@@ -1,5 +1,7 @@
 # Deck E-Commerce Store
 
+![Demo](docs/demo.gif)
+
 A premium clothing brand e-commerce store built with modern technologies.
 
 ## 🏗️ Architecture
