@@ -6,7 +6,7 @@ A premium clothing brand e-commerce store built with modern technologies.
 
 ## 🏗️ Architecture
 
-- **Frontend**: Next.js 14 with TypeScript, Tailwind CSS, and Shadcn/UI
+- **Frontend**: Next.js 15 with TypeScript, Tailwind CSS, and Shadcn/UI
 - **Backend**: Medusa.js headless e-commerce platform
 - **Database**: PostgreSQL with Redis for caching
 - **Payments**: Stripe integration

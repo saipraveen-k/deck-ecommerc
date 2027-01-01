@@ -117,7 +117,7 @@ Ctrl+C in the terminal
 ```
 deck-ecommerce/
 ├── apps/
-│   ├── frontend/          # Next.js 14 application
+│   ├── frontend/          # Next.js 15 application
 │   └── backend/           # Express.js API server
 ├── packages/
 │   └── ui/               # Shared components
