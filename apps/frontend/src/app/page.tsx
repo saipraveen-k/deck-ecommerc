@@ -117,7 +117,7 @@ export default function HomePage() {
               Shop Now
               <ArrowRight className="ml-2 w-5 h-5" />
             </Button>
-            <Button size="lg" variant="outline" className="border-white text-white hover:bg-white hover:text-primary">
+            <Button size="lg" variant="outline" className="border-white bg-transparent text-white hover:bg-white hover:text-primary">
               View Collection
             </Button>
           </div>
